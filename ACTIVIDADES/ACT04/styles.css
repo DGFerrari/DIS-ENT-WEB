@@ -1,0 +1,435 @@
+/* ============================================
+   ACTIVITAT 4: GALERIA INSTAGRAM AMB CSS GRID
+   Nom: 
+   Restaurant: 
+   ============================================ */
+
+/* ============================================
+   VARIABLES CSS
+   Copia aquí les variables de les Activitats 2 i 3
+   ============================================ */
+
+:root {
+   --primary-color: #121216;
+  --secondary-color: #2B3542;
+  --accent-color: #D32F2F;
+  --background-color: #19191f;
+  --surface-color: #24242c;
+  --text-color: #f5f0e6;
+  --muted-color: #c5bdaf;
+  --gold-color: #f2b84b;
+  --content-width: 1100px;
+}
+
+
+/* ============================================
+   RESET I ESTILS GENERALS
+   ============================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Elimina l'estil de les llistes */
+ul {
+  list-style: none;
+}
+
+/* Estil dels links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ============================================
+   TIPOGRAFIA
+   ============================================ */
+
+h1 {
+  color: var(--gold-color);
+  font-family: 'Fugaz One', cursive;
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  line-height: 1.15;
+}
+
+h2 {
+  font-family: 'Carter One', cursive;
+  line-height: 1.25;
+}
+
+h3 {
+  font-family: 'Carter One', cursive;
+  line-height: 1;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* ============================================
+   NAVEGACIÓ AMB FLEXBOX (reutilitzat)
+   Copia el codi de l'Activitat 3
+   ============================================ */
+
+header {
+  /* Afegeix els teus estils aquí */
+  display: flex;
+  background-color: var(--accent-color);
+  border-bottom: 4px solid var(--gold-color);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav {
+  /* Usa display: flex i justify-content per distribuir logo i menu */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: 0.9rem 1.5rem;
+}
+
+.logo {
+  /* Estilitza el logo */
+  font-family: 'Fugaz One', cursive;
+  font-size: 1.6rem;
+  color: var(--text-color);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.nav-menu {
+  /* Usa display: flex per organitzar els links en fila */
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.nav-menu li {
+  /* Espaiat entre links */
+  padding: 0 0.25rem;
+}
+
+.nav-menu a {
+  /* Estils dels links */
+  display: block;
+  padding: 0.4rem 0.9rem;
+  border-radius: 20px;
+  font-weight: bold;
+  color: var(--text-color);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.nav-menu a:hover {
+  /* Efecte hover */
+  background-color: var(--primary-color);
+  color: var(--gold-color);
+}
+
+/* ============================================
+   HERO SECTION AMB FLEXBOX
+   ============================================ */
+
+.hero {
+  /* Usa display: flex i justify-content/align-items per centrar */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  min-height: 55vh;
+  padding: 3rem 1.5rem;
+  text-align: center;
+  background:
+    linear-gradient(rgba(18, 18, 22, 0.65), rgba(18, 18, 22, 0.85)),
+    var(--secondary-color);
+}
+
+.hero h1 {
+  /* Estils del títol */
+  text-shadow: 2px 3px 0 var(--accent-color);
+}
+
+.hero p {
+  /* Estils del paràgraf */
+  max-width: 600px;
+  font-size: 1.2rem;
+  color: var(--muted-color);
+}
+
+/* ============================================
+   FILTRES DE CATEGORIA AMB FLEXBOX
+   ============================================ */
+
+.category-filters {
+  /* Contenidor dels filtres */
+  padding: 2rem 1.5rem 0.5rem;
+}
+
+.filters {
+  /* Usa display: flex, gap i flex-wrap */
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.8rem;
+  max-width: var(--content-width);
+  margin: 0 auto;
+}
+
+.filter-btn {
+  /* Estils dels botons de filtre */
+  padding: 0.6rem 1.4rem;
+  border: 2px solid var(--accent-color);
+  border-radius: 30px;
+  background-color: transparent;
+  color: var(--text-color);
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s, transform 0.2s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  /* Efecte hover i estat actiu */
+  background-color: var(--accent-color);
+  color: var(--text-color);
+  transform: translateY(-2px);
+}
+
+/* ============================================
+   GALERIA PRINCIPAL AMB CSS GRID
+   Aquí és on apliques Grid!
+   ============================================ */
+
+.galeria-section {
+  /* Contenidor de la galeria */
+}
+
+.galeria-grid {
+  /*  APLICA CSS GRID AQUÍ  */
+  /* display: grid; */
+  /* grid-template-columns: repeat(4, 1fr); */
+  /* gap: 15px; */
+}
+
+.galeria-item {
+  /* Contenidor de cada foto */
+  /* position: relative per l'overlay */
+  /* aspect-ratio: 1 / 1 per mantenir quadrats */
+}
+
+
+/* ============================================
+   CONTINGUT DE LA FOTO
+   ============================================ */
+
+.galeria-item img {
+  /* Estils de la imatge real (si n'hi ha) */
+  /* width: 100%; height: 100%; object-fit: cover; */
+}
+
+.placeholder {
+  /* Estils del placeholder (emoji) si no hi ha imatge */
+  /* display: flex per centrar l'emoji */
+}
+
+.galeria-item:hover img {
+  /* Efecte zoom en hover */
+  /* transform: scale(1.1); */
+}
+
+
+/* ============================================
+   FOTOS DESTACADES AMB GRID-COLUMN I GRID-ROW 
+   Fan que algunes fotos ocupin més espai
+   ============================================ */
+
+.galeria-item.destacada {
+  /* USA grid-column i grid-row */
+  /* grid-column: span 2; */
+  /* grid-row: span 2; */
+}
+
+/* Pots crear altres mides destacades */
+.galeria-item.destacada-gran {
+  /* grid-column: span 3; */
+  /* grid-row: span 2; */
+}
+
+
+/* ============================================
+   OVERLAY AMB INFORMACIÓ
+   Apareix en fer hover sobre la foto
+   ============================================ */
+
+.galeria-overlay {
+  /* position: absolute per col·locar-lo sobre la foto */
+  /* top: 0; left: 0; width: 100%; height: 100%; */
+  /* background: rgba(0, 0, 0, 0.8); */
+
+  /* Usa display: flex per centrar el contingut */
+
+  /* opacity: 0 per defecte (ocult) */
+  /* transition per efecte suau */
+}
+
+.galeria-item:hover .galeria-overlay {
+  /* opacity: 1 quan fas hover */
+}
+
+/* Contingut de l'overlay */
+.overlay-stats {
+  /* Usa display: flex per posar likes i comentaris en fila */
+}
+
+.overlay-stat {
+  /* Estils de cada stat (likes, comentaris) */
+}
+
+.overlay-description {
+  /* Descripció de la foto */
+}
+
+.overlay-category {
+  /* Badge de categoria */
+}
+
+
+/* ============================================
+   FOOTER AMB FLEXBOX
+   ============================================ */
+
+footer {
+  /* Estils del footer */
+  margin-top: 2rem;
+  padding: 2rem 1.5rem;
+  background-color: var(--primary-color);
+  border-top: 4px solid var(--accent-color);
+}
+
+.footer-content {
+  /* Usa display: flex i justify-content: space-between */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  max-width: var(--content-width);
+  margin: 0 auto;
+}
+
+.footer-info {
+  /* Info del footer */
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: 0.9rem;
+  color: var(--muted-color);
+}
+
+.footer-social {
+  /* Xarxes socials amb Flexbox */
+  display: flex;
+  gap: 0.8rem;
+}
+
+.social-link {
+  /* Estils dels links socials */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: var(--accent-color);
+  font-size: 1.2rem;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.social-link:hover {
+  /* Efecte hover */
+  background-color: var(--gold-color);
+  transform: scale(1.1);
+}
+
+/* ============================================
+   RESPONSIVE AMB MEDIA QUERIES
+   Adapta la galeria a diferents mides
+   ============================================ */
+
+/* Desktop Mitjà - 3 columnes PODEU CANVIAR ELS TAMANYS DE LES MEDIA */
+@media (max-width: 1200px) {
+  .galeria-grid {
+    /* Canvia a 3 columnes */
+    /* grid-template-columns: repeat(3, 1fr); */
+  }
+
+  /* Ajusta les fotos destacades si cal */
+}
+
+/* Tablet - 2 columnes */
+@media (max-width: 768px) {
+
+  /* Adapta la navegació */
+  nav {
+    /* flex-direction: column si cal */
+  }
+
+  .nav-menu {
+    /* Adapta el menu */
+  }
+
+  /* Adapta el hero */
+  .hero h1 {
+    /* Redueix la mida */
+  }
+
+  /* Galeria 2 columnes */
+  .galeria-grid {
+    /* grid-template-columns: repeat(2, 1fr); */
+    /* gap: 10px; */
+  }
+
+  /* Adapta les fotos destacades */
+  .galeria-item.destacada {
+    /* Mantén 2x2 o canvia a 1x1 si vols */
+  }
+
+  /* Footer responsive */
+  .footer-content {
+    /* flex-direction: column; */
+  }
+}
+
+/* Mòbil - 1 columna */
+@media (max-width: 480px) {
+
+  /* Filtres més petits */
+  .filter-btn {
+    /* Redueix padding i font-size */
+  }
+
+  /* Galeria 1 columna */
+  .galeria-grid {
+    /* grid-template-columns: 1fr; */
+  }
+
+  /* Totes les fotos iguals (1x1) */
+  .galeria-item.destacada,
+  .galeria-item.destacada-gran {
+    /* grid-column: span 1; */
+    /* grid-row: span 1; */
+  }
+
+  /* Overlay sempre visible o activar amb :active en lloc de :hover */
+}

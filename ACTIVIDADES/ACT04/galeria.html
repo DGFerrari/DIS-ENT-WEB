@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari Burguer - Galeria Instagram</title>
+    
+    <!-- Afegeix aquí el teu link de Google Fonts (mateix de les Act 2 i 3) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Carter+One&family=Fugaz+One&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- HEADER AMB NAVEGACIÓ -->
+    <header>
+        <nav>
+            <div class="logo">Ferrari Burguer</div>
+            <ul class="nav-menu">
+                <li><a href="#inici">Inici</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="#contacte">Contacte</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="inici" class="hero">
+        <h1>Senteix el sabor de Ferrari</h1>
+        <p>Descobreix els nostres plats preparats amb ingredients frescos i locals</p>
+    </section>
+
+    <!-- FILTRES DE CATEGORIA -->
+    <section class="filters-section">
+        <div class="filters">
+            <button class="filter-btn active" data-category="tots">Tots</button>
+            <button class="filter-btn" data-category="plats">Plats</button>
+            <button class="filter-btn" data-category="ambient">Ambient</button>
+            <button class="filter-btn" data-category="equip">Equip</button>
+            <button class="filter-btn" data-category="events">Esdeveniments</button>
+        </div>
+    </section>
+
+    <!-- GALERIA PRINCIPAL AMB GRID -->
+    <section id="galeria" class="galeria-section">
+        <div class="galeria-grid">
+            
+            <!-- FOTO 1 - DESTACADA 2x2 (PODEU TREURE ELS EMOJIS)-->
+            <div class="galeria-item destacada" data-category="plats">
+                <img src="images/burger1.jpg" alt="Hamburguesa Testarossa" loading="lazy">
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 234</span>
+                        <span class="overlay-stat">💬 12</span>
+                    </div>
+                    <p class="overlay-description">Hamburguesa Testarossa: vedella Angus, cheddar i salsa Rosso Corsa en pa de brioix</p>
+                    <span class="overlay-category">Plats</span>
+                </div>
+            </div>
+
+            <!-- FOTO 2 -->
+            <div class="galeria-item" data-category="ambient">
+                <div class="placeholder">🏠</div>
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 189</span>
+                        <span class="overlay-stat">💬 8</span>
+                    </div>
+                    <p class="overlay-description">L'ambient del Ferrari Burguer, inspirat en el món del motor</p>
+                    <span class="overlay-category">Ambient</span>
+                </div>
+            </div>
+
+            <!-- FOTO 3 -->
+            <div class="galeria-item" data-category="plats">
+                <img src="images/burger2.jpg" alt="Hamburguesa Enzo Picant" loading="lazy">
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 156</span>
+                        <span class="overlay-stat">💬 5</span>
+                    </div>
+                    <p class="overlay-description">Hamburguesa Enzo Picant</p>
+                    <span class="overlay-category">Plats</span>
+                </div>
+            </div>
+
+            <!-- FOTO 4 -->
+            <div class="galeria-item" data-category="equip">
+                <div class="placeholder">👨‍🍳</div>
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 203</span>
+                        <span class="overlay-stat">💬 15</span>
+                    </div>
+                    <p class="overlay-description">El nostre chef al capdavant de la cuina</p>
+                    <span class="overlay-category">Equip</span>
+                </div>
+            </div>
+
+            <!-- FOTO 5 -->
+            <div class="galeria-item" data-category="plats">
+                <img src="images/burger3.jpg" alt="Hamburguesa Scuderia Veggie" loading="lazy">
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 178</span>
+                        <span class="overlay-stat">💬 9</span>
+                    </div>
+                    <p class="overlay-description">Hamburguesa Scuderia Veggie</p>
+                    <span class="overlay-category">Plats</span>
+                </div>
+            </div>
+
+            <!-- FOTO 6 - DESTACADA 2x2 -->
+            <div class="galeria-item destacada" data-category="ambient">
+                <div class="placeholder">🌅</div>
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 298</span>
+                        <span class="overlay-stat">💬 22</span>
+                    </div>
+                    <p class="overlay-description">La terrassa del Ferrari Burguer al capvespre</p>
+                    <span class="overlay-category">Ambient</span>
+                </div>
+            </div>
+
+            <!-- FOTO 7 -->
+            <div class="galeria-item" data-category="events">
+                <div class="placeholder">🎉</div>
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 267</span>
+                        <span class="overlay-stat">💬 18</span>
+                    </div>
+                    <p class="overlay-description">Celebració d'un esdeveniment especial al restaurant</p>
+                    <span class="overlay-category">Esdeveniments</span>
+                </div>
+            </div>
+
+            <!-- FOTO 8 -->
+            <div class="galeria-item" data-category="plats">
+                <img src="images/burger4.jpg" alt="Hamburguesa F40" loading="lazy">
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 145</span>
+                        <span class="overlay-stat">💬 6</span>
+                    </div>
+                    <p class="overlay-description">Hamburguesa F40</p>
+                    <span class="overlay-category">Plats</span>
+                </div>
+            </div>
+
+            <!-- FOTO 9 -->
+            <div class="galeria-item" data-category="ambient">
+                <div class="placeholder">🍷</div>
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 189</span>
+                        <span class="overlay-stat">💬 11</span>
+                    </div>
+                    <p class="overlay-description">Lambrusco Rosso i Birra Moretti ben fredes</p>
+                    <span class="overlay-category">Ambient</span>
+                </div>
+            </div>
+
+            <!-- FOTO 10 -->
+            <div class="galeria-item" data-category="plats">
+                <img src="images/entrant1.jpg" alt="Pit Stop Nuggets" loading="lazy">
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 132</span>
+                        <span class="overlay-stat">💬 4</span>
+                    </div>
+                    <p class="overlay-description">Pit Stop Nuggets</p>
+                    <span class="overlay-category">Plats</span>
+                </div>
+            </div>
+
+            <!-- FOTO 11 -->
+            <div class="galeria-item" data-category="equip">
+                <div class="placeholder">👥</div>
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 221</span>
+                        <span class="overlay-stat">💬 14</span>
+                    </div>
+                    <p class="overlay-description">L'equip del Ferrari Burguer treballant en plena hora punta</p>
+                    <span class="overlay-category">Equip</span>
+                </div>
+            </div>
+
+            <!-- FOTO 12 - DESTACADA 2x2 -->
+            <div class="galeria-item destacada" data-category="plats">
+                <img src="images/postre1.jpg" alt="Brownie Podi" loading="lazy">
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 312</span>
+                        <span class="overlay-stat">💬 25</span>
+                    </div>
+                    <p class="overlay-description">Brownie Podi</p>
+                    <span class="overlay-category">Plats</span>
+                </div>
+            </div>
+
+            <!-- FOTO 13 -->
+            <div class="galeria-item" data-category="ambient">
+                <div class="placeholder">💡</div>
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 176</span>
+                        <span class="overlay-stat">💬 7</span>
+                    </div>
+                    <p class="overlay-description">Il·luminació i decoració del local</p>
+                    <span class="overlay-category">Ambient</span>
+                </div>
+            </div>
+
+            <!-- FOTO 14 -->
+            <div class="galeria-item" data-category="plats">
+                <img src="images/entrant2.jpg" alt="Patates Maranello" loading="lazy">
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 198</span>
+                        <span class="overlay-stat">💬 10</span>
+                    </div>
+                    <p class="overlay-description">Patates Maranello</p>
+                    <span class="overlay-category">Plats</span>
+                </div>
+            </div>
+
+            <!-- FOTO 15 -->
+            <div class="galeria-item" data-category="events">
+                <div class="placeholder">🎊</div>
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 245</span>
+                        <span class="overlay-stat">💬 19</span>
+                    </div>
+                    <p class="overlay-description">Celebració amb amics a Ferrari Burguer</p>
+                    <span class="overlay-category">Esdeveniments</span>
+                </div>
+            </div>
+
+            <!-- FOTO 16 -->
+            <div class="galeria-item" data-category="plats">
+                <img src="images/entrant3.jpg" alt="Anells de Ceba Monza" loading="lazy">
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 167</span>
+                        <span class="overlay-stat">💬 8</span>
+                    </div>
+                    <p class="overlay-description">Anells de Ceba Monza</p>
+                    <span class="overlay-category">Plats</span>
+                </div>
+            </div>
+
+            <!-- FOTO 17 -->
+            <div class="galeria-item" data-category="ambient">
+                <div class="placeholder">🪴</div>
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 154</span>
+                        <span class="overlay-stat">💬 5</span>
+                    </div>
+                    <p class="overlay-description">Detalls de decoració del restaurant</p>
+                    <span class="overlay-category">Ambient</span>
+                </div>
+            </div>
+
+            <!-- FOTO 18 -->
+            <div class="galeria-item" data-category="plats">
+                <img src="images/postre3.jpg" alt="Copa Rosso Corsa" loading="lazy">
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 201</span>
+                        <span class="overlay-stat">💬 12</span>
+                    </div>
+                    <p class="overlay-description">Copa Rosso Corsa</p>
+                    <span class="overlay-category">Plats</span>
+                </div>
+            </div>
+
+            <!-- FOTO 19 -->
+            <div class="galeria-item" data-category="equip">
+                <div class="placeholder">👨‍🍳</div>
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 187</span>
+                        <span class="overlay-stat">💬 9</span>
+                    </div>
+                    <p class="overlay-description">El chef preparant una Hamburguesa F40</p>
+                    <span class="overlay-category">Equip</span>
+                </div>
+            </div>
+
+            <!-- FOTO 20 -->
+            <div class="galeria-item" data-category="plats">
+                <img src="images/postre2.jpg" alt="Gelat Cavallino" loading="lazy">
+                <div class="galeria-overlay">
+                    <div class="overlay-stats">
+                        <span class="overlay-stat">❤️ 223</span>
+                        <span class="overlay-stat">💬 16</span>
+                    </div>
+                    <p class="overlay-description">Gelat Cavallino</p>
+                    <span class="overlay-category">Plats</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contacte">
+        <div class="footer-content">
+            <div class="footer-info">
+                <p>&copy; 2024 Ferrari Burguer. Tots els drets reservats.</p>
+                <p>Adreça: Carrer del Cavallino Rampante, 12, Barcelona</p>
+                <p>Tel: 931 234 567 | Email: info@ferrariburguer.cat</p>
+            </div>
+            <div class="footer-social">
+                <a href="#" class="social-link" aria-label="Instagram" title="Instagram"></a>
+                <a href="#" class="social-link" aria-label="Facebook" title="Facebook"></a>
+                <a href="#" class="social-link" aria-label="Twitter" title="Twitter"></a>
+                <a href="#" class="social-link" aria-label="TikTok" title="TikTok"></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
