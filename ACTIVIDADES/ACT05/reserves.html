@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ca">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -24,28 +24,28 @@
          - navbar-nav, nav-item, nav-link
          ============================================ -->
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark">>
-        <div>
+        <div class="container">
             <!-- Logo/Nom del restaurant -->
-            <a href="#">
+            <a href="#" class="navbar-brand fw-bold">
                 🍕 Freddy Fazbear's Pizza
             </a>
             
             <!-- TODO: Botó hamburguesa per mòbil -->
-            <button type="button">
-                <span></span>
+            <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
             </button>
             
             <!-- TODO: Links de navegació que es col·lapsen -->
             <div id="navbarNav">
-                <ul>
-                    <li>
-                        <a href="#reserves">Reserves</a>
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a href="#reserves" class="nav-link">Reserves</a>
                     </li>
-                    <li>
-                        <a href="#horaris">Disponibilitat</a>
+                    <li class="nav-item">
+                        <a href="#horaris" class="nav-link">Disponibilitat</a>
                     </li>
-                    <li>
-                        <a href="#contacte">Contacte</a>
+                    <li class="nav-item">
+                        <a href="#contacte" class="nav-link">Contacte</a>
                     </li>
                 </ul>
             </div>
@@ -61,16 +61,16 @@
          - lead, mb-4
          - btn, btn-light, btn-lg
          ============================================ -->
-    <section id="reserves">
-        <div>
-            <h1>
+    <section id="reserves" class="bg-primary text-white text-center py-5">
+        <div class="container">
+            <h1 class="display-3 fw-bold mb-3">
                 Reserva la teva taula
             </h1>
-            <p>
+            <p class="lead mb-4">
                 Gaudeix de la millor experiència gastronòmica
             </p>
             <!-- TODO: Botó que obre el modal (data-bs-toggle i data-bs-target) -->
-            <button class="btn">
+            <button class="btn" class="btn btn-light btn-lg" data-bs-toggle="modal" data-bs-target="#reservaModal">
                 Fer una reserva ara
             </button>
         </div>
@@ -93,19 +93,19 @@
          TODO: Afegir Button classes
          - btn, btn-primary, w-100
          ============================================ -->
-    <section id="horaris">
-        <div>
-            <h2>Disponibilitat d'avui</h2>
+    <section id="horaris" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Disponibilitat d'avui</h2>
             
-            <div>
+            <div class="row g-4">
                 
                 <!-- CARD 1: Disponible -->
-                <div>
-                    <div>
-                        <div>
-                            <div>
-                                <h5>13:00 - 15:00</h5>
-                                <span>Disponible</span>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h5 class="card-title mb-0">13:00 - 15:00</h5>
+                                <span class="badge bg-success">Disponible</span>
                             </div>
                             <p>
                                 Àmplia disponibilitat per dinar
@@ -121,12 +121,12 @@
                 </div>
                 
                 <!-- CARD 2: Poques places -->
-                <div>
-                    <div>
-                        <div>
-                            <div>
-                                <h5>20:00 - 22:00</h5>
-                                <span>Poques places</span>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h5 classs="card-title mb-0">20:00 - 22:00</h5>
+                                <span class="badge bg-warning">Poques places</span>
                             </div>
                             <p>
                                 Sopar en horari popular
@@ -142,10 +142,10 @@
                 </div>
                 
                 <!-- CARD 3: Complet -->
-                <div>
-                    <div>
-                        <div>
-                            <div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
                                 <h5>22:00 - 23:30</h5>
                                 <span>Complet</span>
                             </div>
