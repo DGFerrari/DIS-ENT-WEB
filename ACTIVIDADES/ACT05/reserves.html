@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[Nom del Restaurant] - Reserves</title>
+    
+    <!-- Bootstrap 5 CSS - JA ENLLAÇAT -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- CSS personalitzat (opcional per mantenir coherència amb Act 2-4) -->
+    <link rel="stylesheet" href="reserves.css">
+</head>
+<body>
+    
+    <!-- ============================================
+         NAVBAR BOOTSTRAP
+         TODO: Afegir classes Bootstrap per fer-la responsive
+         - navbar, navbar-expand-lg, navbar-dark, bg-dark
+         - container
+         - navbar-brand
+         - navbar-toggler (botó hamburguesa)
+         - collapse, navbar-collapse
+         - navbar-nav, nav-item, nav-link
+         ============================================ -->
+    <nav>
+        <div>
+            <!-- Logo/Nom del restaurant -->
+            <a href="#">
+                🍕 [Nom Restaurant]
+            </a>
+            
+            <!-- TODO: Botó hamburguesa per mòbil -->
+            <button type="button">
+                <span></span>
+            </button>
+            
+            <!-- TODO: Links de navegació que es col·lapsen -->
+            <div id="navbarNav">
+                <ul>
+                    <li>
+                        <a href="#reserves">Reserves</a>
+                    </li>
+                    <li>
+                        <a href="#horaris">Disponibilitat</a>
+                    </li>
+                    <li>
+                        <a href="#contacte">Contacte</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- ============================================
+         HERO SECTION
+         TODO: Afegir utilities de Bootstrap
+         - bg-primary, text-white, text-center, py-5
+         - container
+         - display-3, fw-bold, mb-3
+         - lead, mb-4
+         - btn, btn-light, btn-lg
+         ============================================ -->
+    <section id="reserves">
+        <div>
+            <h1>
+                Reserva la teva taula
+            </h1>
+            <p>
+                Gaudeix de la millor experiència gastronòmica
+            </p>
+            <!-- TODO: Botó que obre el modal (data-bs-toggle i data-bs-target) -->
+            <button>
+                Fer una reserva ara
+            </button>
+        </div>
+    </section>
+    
+    <!-- ============================================
+         CARDS DE DISPONIBILITAT
+         TODO: Afegir sistema de Grid de Bootstrap
+         - container
+         - row, g-4
+         - col-12, col-md-6, col-lg-4
+         TODO: Afegir classes de Card
+         - card, h-100, shadow
+         - card-body
+         - card-title, card-text
+         TODO: Afegir Flexbox utilities
+         - d-flex, justify-content-between, align-items-center
+         TODO: Afegir Badges
+         - badge, bg-success, bg-warning, bg-danger
+         TODO: Afegir Button classes
+         - btn, btn-primary, w-100
+         ============================================ -->
+    <section id="horaris">
+        <div>
+            <h2>Disponibilitat d'avui</h2>
+            
+            <div>
+                
+                <!-- CARD 1: Disponible -->
+                <div>
+                    <div>
+                        <div>
+                            <div>
+                                <h5>13:00 - 15:00</h5>
+                                <span>Disponible</span>
+                            </div>
+                            <p>
+                                Àmplia disponibilitat per dinar
+                            </p>
+                            <p>
+                                <span>8 taules</span> disponibles
+                            </p>
+                            <button>
+                                Reservar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- CARD 2: Poques places -->
+                <div>
+                    <div>
+                        <div>
+                            <div>
+                                <h5>20:00 - 22:00</h5>
+                                <span>Poques places</span>
+                            </div>
+                            <p>
+                                Sopar en horari popular
+                            </p>
+                            <p>
+                                <span>2 taules</span> disponibles
+                            </p>
+                            <button>
+                                Reservar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- CARD 3: Complet -->
+                <div>
+                    <div>
+                        <div>
+                            <div>
+                                <h5>22:00 - 23:30</h5>
+                                <span>Complet</span>
+                            </div>
+                            <p>
+                                Sopar tardà
+                            </p>
+                            <p>
+                                <span>0 taules</span> disponibles
+                            </p>
+                            <button disabled>
+                                No disponible
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+    
+    <!-- ============================================
+         FORMULARI DE CONTACTE
+         TODO: Afegir classes de formulari Bootstrap
+         - form-label
+         - form-control (per inputs i textarea)
+         - form-select (per select)
+         - form-check, form-check-input, form-check-label
+         - needs-validation (per validació)
+         - invalid-feedback (missatges d'error)
+         TODO: Afegir utilities
+         - bg-light, py-5
+         - mb-3 (margin bottom entre camps)
+         - text-danger (per asteriscs *)
+         ============================================ -->
+    <section id="contacte">
+        <div>
+            <h2>Contacta'ns</h2>
+            <p>
+                Tens alguna pregunta? Omple el formulari
+            </p>
+            
+            <div>
+                <div>
+                    <div>
+                        <div>
+                            
+                            <form novalidate>
+                                
+                                <!-- Nom -->
+                                <div>
+                                    <label for="nom">
+                                        Nom complet <span>*</span>
+                                    </label>
+                                    <input type="text" id="nom" placeholder="Joan Garcia" required>
+                                    <div>
+                                        Si us plau, introdueix el teu nom
+                                    </div>
+                                </div>
+                                
+                                <!-- Email -->
+                                <div>
+                                    <label for="email">
+                                        Email <span>*</span>
+                                    </label>
+                                    <input type="email" id="email" placeholder="joan@example.com" required>
+                                    <div>
+                                        Si us plau, introdueix un email vàlid
+                                    </div>
+                                </div>
+                                
+                                <!-- Telèfon -->
+                                <div>
+                                    <label for="telefon">
+                                        Telèfon <span>*</span>
+                                    </label>
+                                    <input type="tel" id="telefon" placeholder="600 123 456" pattern="[0-9]{9}" required>
+                                    <div>
+                                        Introdueix 9 dígits
+                                    </div>
+                                </div>
+                                
+                                <!-- Select -->
+                                <div>
+                                    <label for="tipus">Tipus de consulta</label>
+                                    <select id="tipus">
+                                        <option selected>Tria una opció...</option>
+                                        <option value="reserva">Reserva</option>
+                                        <option value="info">Informació</option>
+                                        <option value="queixes">Queixes</option>
+                                    </select>
+                                </div>
+                                
+                                <!-- Textarea -->
+                                <div>
+                                    <label for="missatge">Missatge</label>
+                                    <textarea id="missatge" rows="4"></textarea>
+                                </div>
+                                
+                                <!-- Checkbox -->
+                                <div>
+                                    <input type="checkbox" id="accepto" required>
+                                    <label for="accepto">
+                                        Accepto la política <span>*</span>
+                                    </label>
+                                    <div>
+                                        Has d'acceptar
+                                    </div>
+                                </div>
+                                
+                                <!-- Botó submit -->
+                                <button type="submit">
+                                    Enviar
+                                </button>
+                                
+                            </form>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ============================================
+         FOOTER
+         TODO: Afegir classes de Grid
+         - container
+         - row, g-4
+         - col-md-4
+         TODO: Afegir utilities
+         - bg-dark, text-white, py-5, mt-5
+         - mb-3, mb-0
+         - list-unstyled
+         - text-white-50 (text semi-transparent)
+         ============================================ -->
+    <footer>
+        <div>
+            <div>
+                
+                <!-- Columna 1 -->
+                <div>
+                    <h5>[Nom Restaurant]</h5>
+                    <p>
+                        La millor experiència gastronòmica
+                    </p>
+                </div>
+                
+                <!-- Columna 2 -->
+                <div>
+                    <h5>Horari</h5>
+                    <ul>
+                        <li>Dilluns: Tancat</li>
+                        <li>Dimarts-Diumenge: 13:00-23:30</li>
+                    </ul>
+                </div>
+                
+                <!-- Columna 3 -->
+                <div>
+                    <h5>Contacte</h5>
+                    <ul>
+                        <li>Carrer Exemple, 123</li>
+                        <li>600 123 456</li>
+                        <li>info@restaurant.cat</li>
+                    </ul>
+                    <div>
+                        <a href="#"></a>
+                        <a href="#"></a>
+                        <a href="#"></a>
+                    </div>
+                </div>
+                
+            </div>
+            
+            <hr>
+            
+            <div>
+                <p>&copy; 2024 [Nom Restaurant]</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- ============================================
+         MODAL DE RESERVA
+         TODO: Afegir classes de Modal
+         - modal, fade
+         - modal-dialog, modal-dialog-centered
+         - modal-content
+         - modal-header, modal-body, modal-footer
+         - modal-title
+         - btn-close, btn-close-white
+         TODO: Afegir data attributes
+         - data-bs-toggle="modal"
+         - data-bs-target="#reservaModal"
+         - data-bs-dismiss="modal"
+         TODO: Afegir Alert dins modal
+         - alert, alert-info
+         ============================================ -->
+    <div id="reservaModal" tabindex="-1">
+        <div>
+            <div>
+                
+                <!-- Header -->
+                <div>
+                    <h5>Reserva la teva taula</h5>
+                    <button type="button"></button>
+                </div>
+                
+                <!-- Body -->
+                <div>
+                    <form id="formReserva">
+                        
+                        <div>
+                            <label for="nomModal">Nom</label>
+                            <input type="text" id="nomModal" required>
+                        </div>
+                        
+                        <div>
+                            <label for="emailModal">Email</label>
+                            <input type="email" id="emailModal" required>
+                        </div>
+                        
+                        <div>
+                            <div>
+                                <label for="dataModal">Data</label>
+                                <input type="date" id="dataModal" required>
+                            </div>
+                            <div>
+                                <label for="horaModal">Hora</label>
+                                <input type="time" id="horaModal" required>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label for="persones">Persones</label>
+                            <select id="persones" required>
+                                <option value="">Selecciona...</option>
+                                <option value="2">2 persones</option>
+                                <option value="4">4 persones</option>
+                                <option value="6">6 persones</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label for="comentaris">Comentaris</label>
+                            <textarea id="comentaris" rows="2"></textarea>
+                        </div>
+                        
+                        <!-- Alert informatiu -->
+                        <div role="alert">
+                            <small>
+                                <strong>Nota:</strong> Rebràs confirmació per email
+                            </small>
+                        </div>
+                        
+                    </form>
+                </div>
+                
+                <!-- Footer -->
+                <div>
+                    <button type="button">
+                        Cancel·lar
+                    </button>
+                    <button type="button" onclick="confirmarReserva()">
+                        Confirmar
+                    </button>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+    
+    <!-- ============================================
+         SCRIPTS - JA PROPORCIONATS
+         ============================================ -->
+    
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Validació de formularis -->
+    <script>
+    (function () {
+        'use strict'
+        var forms = document.querySelectorAll('.needs-validation')
+        Array.prototype.slice.call(forms).forEach(function (form) {
+            form.addEventListener('submit', function (event) {
+                if (!form.checkValidity()) {
+                    event.preventDefault()
+                    event.stopPropagation()
+                }
+                form.classList.add('was-validated')
+            }, false)
+        })
+    })()
+    </script>
+    
+    <!-- Confirmació de reserva -->
+    <script>
+    function confirmarReserva() {
+        const modal = bootstrap.Modal.getInstance(document.getElementById('reservaModal'));
+        modal.hide();
+        
+        const alertDiv = document.createElement('div');
+        alertDiv.className = 'alert alert-success alert-dismissible fade show position-fixed top-0 start-50 translate-middle-x mt-3';
+        alertDiv.style.zIndex = '9999';
+        alertDiv.style.maxWidth = '500px';
+        alertDiv.innerHTML = `
+            <h4 class="alert-heading"> Reserva confirmada!</h4>
+            <p class="mb-0">Rebràs un email aviat.</p>
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        `;
+        document.body.appendChild(alertDiv);
+        
+        setTimeout(() => alertDiv.remove(), 5000);
+    }
+    </script>
+    
+</body>
+</html>
