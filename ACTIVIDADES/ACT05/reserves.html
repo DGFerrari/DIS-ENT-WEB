@@ -107,13 +107,13 @@
                                 <h5 class="card-title mb-0">13:00 - 15:00</h5>
                                 <span class="badge bg-success">Disponible</span>
                             </div>
-                            <p>
+                            <p class="card-text text-muted">
                                 Àmplia disponibilitat per dinar
                             </p>
                             <p>
-                                <span>8 taules</span> disponibles
+                                <span class="fw-bold text-success">8 taules</span> disponibles
                             </p>
-                            <button>
+                            <button class="btn btn-primary w-100 btn-success">
                                 Reservar
                             </button>
                         </div>
@@ -128,13 +128,13 @@
                                 <h5 classs="card-title mb-0">20:00 - 22:00</h5>
                                 <span class="badge bg-warning">Poques places</span>
                             </div>
-                            <p>
+                            <p class="card-text text-muted">
                                 Sopar en horari popular
                             </p>
                             <p>
-                                <span>2 taules</span> disponibles
+                                <span class="fw-bold text-warning">2 taules</span> disponibles
                             </p>
-                            <button>
+                            <button class="btn btn-primary w-100 btn-warning">
                                 Reservar
                             </button>
                         </div>
@@ -146,16 +146,16 @@
                     <div class="card h-100 shadow">
                         <div class="card-body">
                             <div class="d-flex justify-content-between align-items-center mb-3">
-                                <h5>22:00 - 23:30</h5>
-                                <span>Complet</span>
+                                <h5 classs="card-title mb-0">22:00 - 23:30</h5>
+                                <span class="badge bg-danger">Complet</span>
                             </div>
-                            <p>
+                            <p class="card-text text-muted">
                                 Sopar tardà
                             </p>
                             <p>
-                                <span>0 taules</span> disponibles
+                                <span class="fw-bold text-danger">0 taules</span> disponibles
                             </p>
-                            <button disabled>
+                            <button disabled class="btn btn-primary w-100 btn-danger">
                                 No disponible
                             </button>
                         </div>
@@ -180,57 +180,57 @@
          - mb-3 (margin bottom entre camps)
          - text-danger (per asteriscs *)
          ============================================ -->
-    <section id="contacte">
-        <div>
-            <h2>Contacta'ns</h2>
-            <p>
+    <section id="contacte" class="bg-light py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Contacta'ns</h2>
+            <p class="text-center text-muted mb-5">
                 Tens alguna pregunta? Omple el formulari
             </p>
             
-            <div>
-                <div>
-                    <div>
-                        <div>
+            <div class="row justify-content-center">
+                <div class="col-md-8 col-lg-6">
+                    <div class="card shadow">
+                        <div class="card-body p-4">
                             
-                            <form novalidate>
+                            <form novalidate class="needs-validation">
                                 
                                 <!-- Nom -->
-                                <div>
-                                    <label for="nom">
-                                        Nom complet <span>*</span>
+                                <div class="mb-3">
+                                    <label for="nom" class="form-label">
+                                        Nom complet <span class="text-danger">*</span>
                                     </label>
-                                    <input type="text" id="nom" placeholder="Joan Garcia" required>
-                                    <div>
+                                    <input type="text" id="nom" placeholder="Joan Garcia" required class="form-control">
+                                    <div class="invalid-feedback text-danger">
                                         Si us plau, introdueix el teu nom
                                     </div>
                                 </div>
                                 
                                 <!-- Email -->
                                 <div>
-                                    <label for="email">
-                                        Email <span>*</span>
+                                    <label for="email" class="form-label">
+                                        Email <span class="text-danger">*</span>
                                     </label>
-                                    <input type="email" id="email" placeholder="joan@example.com" required>
-                                    <div>
+                                    <input type="email" id="email" placeholder="joan@example.com" required class="form-control">
+                                    <div class="invalid-feedback text-danger">
                                         Si us plau, introdueix un email vàlid
                                     </div>
                                 </div>
                                 
                                 <!-- Telèfon -->
                                 <div>
-                                    <label for="telefon">
-                                        Telèfon <span>*</span>
+                                    <label for="telefon" class="form-label">
+                                        Telèfon <span class="text-danger">*</span>
                                     </label>
-                                    <input type="tel" id="telefon" placeholder="600 123 456" pattern="[0-9]{9}" required>
-                                    <div>
+                                    <input type="tel" id="telefon" placeholder="600 123 456" pattern="[0-9]{9}" required class="form-control">
+                                    <div class="invalid-feedback text-danger">
                                         Introdueix 9 dígits
                                     </div>
                                 </div>
                                 
                                 <!-- Select -->
                                 <div>
-                                    <label for="tipus">Tipus de consulta</label>
-                                    <select id="tipus">
+                                    <label for="tipus" class="form-label">Tipus de consulta</label>
+                                    <select id="tipus" class="form-select">
                                         <option selected>Tria una opció...</option>
                                         <option value="reserva">Reserva</option>
                                         <option value="info">Informació</option>
@@ -240,23 +240,23 @@
                                 
                                 <!-- Textarea -->
                                 <div>
-                                    <label for="missatge">Missatge</label>
-                                    <textarea id="missatge" rows="4"></textarea>
+                                    <label for="missatge" class="form-label">Missatge</label>
+                                    <textarea id="missatge" rows="4" class="form-control"></textarea>
                                 </div>
                                 
                                 <!-- Checkbox -->
-                                <div>
-                                    <input type="checkbox" id="accepto" required>
-                                    <label for="accepto">
-                                        Accepto la política <span>*</span>
+                                <div class="form-check mb-3">
+                                    <input type="checkbox" id="accepto" required class="form-check-input">
+                                    <label for="accepto" class="form-check-label">
+                                        Accepto la política <span class="text-danger">*</span>
                                     </label>
-                                    <div>
+                                    <div class="invalid-feedback text-danger">
                                         Has d'acceptar
                                     </div>
                                 </div>
                                 
                                 <!-- Botó submit -->
-                                <button type="submit">
+                                <button type="submit" class="btn btn-primary w-100 btn-lg">
                                     Enviar
                                 </button>
                                 
@@ -281,48 +281,48 @@
          - list-unstyled
          - text-white-50 (text semi-transparent)
          ============================================ -->
-    <footer>
-        <div>
-            <div>
+    <footer class="bg-dark text-white py-5 mt-5">
+        <div class="container">
+            <div class="row g-4">
                 
                 <!-- Columna 1 -->
-                <div>
-                    <h5>Freddy Fazbear's Pizza</h5>
-                    <p>
+                <div class="col-md-4">
+                    <h5 class="mb-3">Freddy Fazbear's Pizza</h5>
+                    <p class="text-white-50">
                         La millor experiència gastronòmica
                     </p>
                 </div>
                 
                 <!-- Columna 2 -->
-                <div>
-                    <h5>Horari</h5>
-                    <ul>
-                        <li>Dilluns: Tancat</li>
-                        <li>Dimarts-Diumenge: 13:00-23:30</li>
+                <div class="col-md-4">
+                    <h5 class="mb-3">Horari</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">Dilluns: Tancat</li>
+                        <li class="mb-2">Dimarts-Diumenge: 13:00-23:30</li>
                     </ul>
                 </div>
                 
                 <!-- Columna 3 -->
-                <div>
-                    <h5>Contacte</h5>
-                    <ul>
-                        <li>Cyclone Drive Hurricane, Utah (UT) 84737, Estats Units</li>
-                        <li>1-833-578-0158</li>
-                        <li>info@fazbearentertainment.com</li>
+                <div class="col-md-4">
+                    <h5 class="mb-3">Contacte</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">Cyclone Drive Hurricane, Utah (UT) 84737, Estats Units</li>
+                        <li class="mb-2">1-833-578-0158</li>
+                        <li class="mb-2">info@fazbearentertainment.com</li>
                     </ul>
                     <div>
-                        <a href="#"></a>
-                        <a href="#"></a>
-                        <a href="#"></a>
+                        <a href="#" class="text-white me-3 fs-4">❤️</a>
+                        <a href="#" class="text-white me-3 fs-4">🍔</a>
+                        <a href="#" class="text-white me-3 fs-4">🍴</a>
                     </div>
                 </div>
                 
             </div>
             
-            <hr>
+            <hr class="my-4 bg-white opacity-25">
             
-            <div>
-                <p>&copy; 2026 Freddy Fazbear's Pizza</p>
+            <div class="text-center">
+                <p class="text-white-50 mb-0">&copy; 2026 Freddy Fazbear's Pizza</p>
             </div>
         </div>
     </footer>
@@ -343,44 +343,44 @@
          TODO: Afegir Alert dins modal
          - alert, alert-info
          ============================================ -->
-    <div id="reservaModal" tabindex="-1">
-        <div>
-            <div>
+    <div id="reservaModal" tabindex="-1" class="modal fade">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
                 
                 <!-- Header -->
-                <div>
-                    <h5>Reserva la teva taula</h5>
-                    <button type="button"></button>
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title">Reserva la teva taula</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
                 </div>
                 
                 <!-- Body -->
-                <div>
+                <div class="modal-body p-4">
                     <form id="formReserva">
                         
-                        <div>
-                            <label for="nomModal">Nom</label>
-                            <input type="text" id="nomModal" required>
+                        <div class="mb-3">
+                            <label for="nomModal" class="form-label">Nom</label>
+                            <input type="text" id="nomModal" required class="form-control">
                         </div>
                         
-                        <div>
-                            <label for="emailModal">Email</label>
-                            <input type="email" id="emailModal" required>
+                        <div class="mb-3">
+                            <label for="emailModal" class="form-label">Email</label>
+                            <input type="email" id="emailModal" required class="form-control">
                         </div>
                         
-                        <div>
+                        <div class="mb-3">
                             <div>
-                                <label for="dataModal">Data</label>
-                                <input type="date" id="dataModal" required>
+                                <label for="dataModal" class="form-label">Data</label>
+                                <input type="date" id="dataModal" required class="form-control">
                             </div>
                             <div>
-                                <label for="horaModal">Hora</label>
-                                <input type="time" id="horaModal" required>
+                                <label for="horaModal" class="form-label">Hora</label>
+                                <input type="time" id="horaModal" required class="form-control">
                             </div>
                         </div>
                         
-                        <div>
-                            <label for="persones">Persones</label>
-                            <select id="persones" required>
+                        <div class="mb-3">
+                            <label for="persones" class="form-label">Persones</label>
+                            <select id="persones" required class="form-select">
                                 <option value="">Selecciona...</option>
                                 <option value="2">2 persones</option>
                                 <option value="4">4 persones</option>
@@ -388,13 +388,13 @@
                             </select>
                         </div>
                         
-                        <div>
-                            <label for="comentaris">Comentaris</label>
-                            <textarea id="comentaris" rows="2"></textarea>
+                        <div class="mb-3">
+                            <label for="comentaris" class="form-label">Comentaris</label>
+                            <textarea id="comentaris" rows="2" class="form-control"></textarea>
                         </div>
                         
                         <!-- Alert informatiu -->
-                        <div role="alert">
+                        <div role="alert" class="alert alert-info mb-0">
                             <small>
                                 <strong>Nota:</strong> Rebràs confirmació per email
                             </small>
@@ -404,11 +404,11 @@
                 </div>
                 
                 <!-- Footer -->
-                <div>
-                    <button type="button">
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
                         Cancel·lar
                     </button>
-                    <button type="button" onclick="confirmarReserva()">
+                    <button type="button" onclick="confirmarReserva()" class="btn btn-primary">
                         Confirmar
                     </button>
                 </div>
